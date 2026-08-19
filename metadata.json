@@ -1,0 +1,6 @@
+{
+  "name": "MU — Creative PDF Workspace",
+  "description": "A modern, local-first web-based PDF editor and creative workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
